@@ -3,6 +3,9 @@ title: "Publications"
 editor: source
 editor_options: 
   chunk_output_type: console
+format: 
+  html:
+    toc-expand: 1
 ---
 
 ## Indexed Publications
@@ -102,6 +105,22 @@ source("wordcloud_script.R")
 ```
 
 ![Wordcloud of publications titles](media/5_wordcloud/wordcloud.png){width=500 height=500 fig-align="center"}
+
+## Published Codes
+
+This section lists the published `R` codes used for data curation, analysis, and visualization in some of my pulications. All codes are published on [GitHub](https://github.com/sina-azad).
+
+```{r}
+#| echo: false
+#| error: false
+#| warning: false
+#| tbl-colwidths: [60, 10, 30]
+
+source("pubs_codes.R")
+
+pubs_codes_table
+
+```
 
 ## Presentations and Talks
 ### 2026
